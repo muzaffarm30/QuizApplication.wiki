@@ -14,4 +14,4 @@ User story 6: As a player, you need to see the final result, so that you know ho
 
 User story 7: As a player, you have an option to end the game, so that you can end the game whenever you want. Acceptance Criteria: you need to select the end option to end the game in progress. Description: Player has an option to end his game whenever he wants during situations. After which the results are calculated and displayed.
 
-User story 8: As a player, you need to see the past results, so that you know your progress. Acceptance Criteria: You need to see all the past final results in order to compare yourself. Description: You need to compare your performance with past results in order to know how well you are in the game.
+User story 8: As a player, you need to LogOut from the the game. Acceptance Criteria: You need to successfully LogOut. Description: You need to compare your performance with past results in order to know how well you are in the game.
