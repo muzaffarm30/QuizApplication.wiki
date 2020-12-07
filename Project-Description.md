@@ -7,6 +7,6 @@ A simple Quiz App that contains a set of questions and its answers and checks fo
 
 TEAM:
 
-KIRAN 
-KYLE 
-MUZAFFAR
+* KIRAN 
+* KYLE 
+* MUZAFFAR
